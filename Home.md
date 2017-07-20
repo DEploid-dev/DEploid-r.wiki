@@ -1,0 +1,1 @@
+Please see [DEploid wiki](https://github.com/mcveanlab/DEploid/wiki).
